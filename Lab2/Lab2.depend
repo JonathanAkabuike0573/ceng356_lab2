@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1770180640 source:c:\users\jonat\onedrive\desktop\lab2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<math.h>
+
